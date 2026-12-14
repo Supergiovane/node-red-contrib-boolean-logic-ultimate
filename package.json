@@ -18,6 +18,14 @@
         "node-red": "^5.0.1",
         "node-red-node-test-helper": "^0.3.6"
     },
+    "overrides": {
+        "tar": "^8.1.8",
+        "css-what": "^8.1.0",
+        "minimatch": "^11.0.13",
+        "glob": "^14.0.9",
+        "ws@7": "^7.5.15",
+        "diff@5": "^5.2.2"
+    },
     "keywords": [
         "node-red",
         "node-red-contrib",
