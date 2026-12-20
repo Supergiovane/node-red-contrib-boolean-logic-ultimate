@@ -54,7 +54,7 @@
 <script type="text/html" data-template-name="HysteresisUltimate">
   <div class="form-row">
     <b>Hysteresis Ultimate</b>
-    &nbsp;&nbsp;<span style="color:red"><i class="fa fa-question-circle"></i>&nbsp;<a target="_blank" href="https://github.com/Supergiovane/node-red-contrib-boolean-logic-ultimate"><u>Help online</u></a></span>
+    &nbsp;&nbsp;<span style="color:red"><i class="fa fa-question-circle"></i>&nbsp;<a target="_blank" href="https://www.maxsupervibe.com/docs/boolean-logic-ultimate/hysteresis/"><u>Help online</u></a></span>
   </div>
 
   <div class="form-row">
@@ -157,4 +157,6 @@ While locked, normal input messages are ignored and output 1 remains suppressed.
 
 1. **State output**: a clone of the input message with the configured ON/OFF `msg.payload`, `msg.event` (`state_changed` or `state_confirmed`) and `msg.hysteresis`, containing `state`, `changed`, `mode`, input `value`, `onThreshold` and `offThreshold`.
 2. **Diagnostics**: events for state changes, invalid inputs, reset and status. The topic is `<controlTopic>/event`, and `msg.payload` contains the event details.
+
+[Full documentation and examples](https://www.maxsupervibe.com/docs/boolean-logic-ultimate/hysteresis/)
 </script>
