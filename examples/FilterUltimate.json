@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "FilterUltimate - true/false routing",
     "disabled": false,
-    "info": "Esempio: instradamento su 2 uscite in base al valore booleano (con supporto translator-config)."
+    "info": "Example: routes messages to 2 outputs by their true/false value (with translator-config)."
   },
   {
     "id": "fil_cmt_1",
     "type": "comment",
     "z": "fil_tab_1",
     "name": "Output 1 = True, Output 2 = False",
-    "info": "Invia \"on\"/\"off\": il translator-config converte a booleano prima del filtro.",
+    "info": "Send \"on\"/\"off\": the translator-config turns them into true/false before the filter.",
     "x": 230,
     "y": 60,
     "wires": []

@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "StatusUltimate - show msg property",
     "disabled": false,
-    "info": "Esempio: mostra il valore di una proprietà del msg nello status del nodo, e lascia passare il msg."
+    "info": "Example: shows the value of a msg property in the node's status, and lets the msg pass."
   },
   {
     "id": "stu_cmt_1",
     "type": "comment",
     "z": "stu_tab_1",
-    "name": "Lo status mostra msg.payload",
-    "info": "Configura la proprietà da mostrare (es. payload, mycar.color, ecc.).",
+    "name": "The status shows msg.payload",
+    "info": "Set the property to show (for example payload, mycar.color, etc.).",
     "x": 200,
     "y": 60,
     "wires": []
@@ -20,8 +20,8 @@
     "id": "stu_inj_1",
     "type": "inject",
     "z": "stu_tab_1",
-    "name": "payload = \"Ciao\"",
-    "props": [{ "p": "payload", "v": "Ciao", "vt": "str" }],
+    "name": "payload = \"Hello\"",
+    "props": [{ "p": "payload", "v": "Hello", "vt": "str" }],
     "repeat": "",
     "crontab": "",
     "once": false,

@@ -19,7 +19,7 @@ Send `true` to play the script from the top; send `false` to stop it where it is
 
 | Command | Effect | Example |
 | ------- | ------ | ------- |
-| `send:value` | Sends a message with this payload. `true` and `false` are sent as booleans, a JSON object such as `{"brightness":80}` as an object, anything else as text. | `send:true` |
+| `send:value` | Sends a message with this payload. `true` and `false` are sent as booleans, numbers such as `100` or `-2.5` as numbers, a JSON object such as `{"brightness":80}` as an object, anything else as text. | `send:true` |
 | `wait:ms` | Waits this many milliseconds. | `wait:1000` |
 | `restart` | Starts the script again from the top, without end until you send `false`. | `restart` |
 | `// text` | A comment: ignored. | `// open the garage` |
@@ -53,6 +53,6 @@ The picture above turns on a LucePlan Blow fan and sets speed 1 with a sequence 
 ## Good to know
 
 - Only real booleans start and stop the script: the texts `"true"` and `on` do nothing.
-- Numbers are sent as text: `send:100` sends `"100"`. If the next node needs a number, convert it, or send an object such as `send:{"value":100}`.
+- Since version 1.2.23 `send:100` sends the number `100`; before, it sent the text `"100"`. A value such as `007` is not a valid number and is still sent as text.
 - A `wait` with a value that is not a number stops the script and the status shows the wrong line.
 - Commands are not case-sensitive (`SEND:true` works); values are sent exactly as written.

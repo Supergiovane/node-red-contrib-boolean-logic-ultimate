@@ -13,16 +13,16 @@ Typical uses: a temperature or distance sensor that jumps up and down; Wi-Fi or 
 
 ## How it works
 
-The filter keeps an estimate and corrects it a little at every reading. How much it trusts a new reading depends on the two parameters, which the node passes to [kalmanjs](https://github.com/wouterbulten/kalmanjs) as its `R` and `Q`:
+The filter keeps an estimate and corrects it a little at every reading. How much it trusts a new reading depends on two parameters, which the node passes to [kalmanjs](https://github.com/wouterbulten/kalmanjs) as its `R` and `Q`:
 
-| Field | Raise it to | Lower it to |
-| ----- | ----------- | ----------- |
-| Measurement noise (R) | follow real changes faster (less smoothing) | smooth more |
-| Process noise (Q) | smooth more (slower to follow changes) | follow real changes faster |
+| Field | What it means | Raise it to | Lower it to |
+| ----- | ------------- | ----------- | ----------- |
+| Process noise (R) | How fast the real value may change. | follow real changes faster (less smoothing) | smooth more |
+| Measurement noise (Q) | How noisy the readings are. | smooth more | follow real changes faster |
 
 The defaults (R 0.01, Q 3) smooth strongly, which suits slow values such as temperatures. If the output lags behind real changes, raise R or lower Q; if it is still jumpy, do the opposite.
 
-Note for those who know Kalman filters: in kalmanjs `R` is the process noise and `Q` the measurement noise, so the names of the two fields are swapped. The table above describes what each field really does.
+Before version 1.2.23 the two fields were labelled the other way round (*Measurement noise (R)* and *Process noise (Q)*). Only the labels changed: your settings and the filter's behaviour stay the same.
 
 ## Configuration
 
@@ -30,8 +30,8 @@ Note for those who know Kalman filters: in kalmanjs `R` is the process noise and
 | -------- | ----------- |
 | Name | The name shown in the flow. |
 | Input | The message property that holds the number. Default `payload`. |
-| Measurement noise (R) | Default 0.01. |
-| Process noise (Q) | Default 3. |
+| Process noise (R) | Default 0.01. |
+| Measurement noise (Q) | Default 3. |
 | Translator Input | Not used by this node. |
 
 ## Input and output

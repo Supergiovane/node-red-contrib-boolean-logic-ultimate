@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "BlinkerUltimate - start/stop/interval",
     "disabled": false,
-    "info": "Esempio: avvia/ferma il blink e cambia l'intervallo tramite msg.interval."
+    "info": "Example: start and stop the blinker, and change its interval with msg.interval."
   },
   {
     "id": "blk_cmt_1",
     "type": "comment",
     "z": "blk_tab_1",
-    "name": "Start/Stop + cambio intervallo",
-    "info": "payload=true avvia; payload=false ferma. msg.interval (ms) cambia la frequenza.",
+    "name": "Start/Stop + change the interval",
+    "info": "payload=true starts it; payload=false stops it. msg.interval (ms) changes the speed.",
     "x": 220,
     "y": 60,
     "wires": []

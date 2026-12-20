@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "ImpulseUltimate - timed sequence",
     "disabled": false,
-    "info": "Esempio: avvia una sequenza di comandi (send/wait/send) quando riceve payload=true."
+    "info": "Example: plays a script of commands (send/wait/send) when it receives payload=true."
   },
   {
     "id": "imp_cmt_1",
     "type": "comment",
     "z": "imp_tab_1",
-    "name": "Start/Stop sequenza",
-    "info": "payload=true avvia la sequenza; payload=false ferma la sequenza in corso.",
+    "name": "Start/Stop the script",
+    "info": "payload=true plays the script; payload=false stops it.",
     "x": 210,
     "y": 60,
     "wires": []

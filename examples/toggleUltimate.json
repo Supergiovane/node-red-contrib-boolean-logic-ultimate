@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "toggleUltimate - toggle true/false",
     "disabled": false,
-    "info": "Esempio: ad ogni msg in ingresso, il nodo alterna il payload tra true e false."
+    "info": "Example: at every incoming msg, the node flips the payload between true and false."
   },
   {
     "id": "tog_cmt_1",
     "type": "comment",
     "z": "tog_tab_1",
-    "name": "Ogni click alterna true/false",
-    "info": "Serve solo che esista msg.payload (il valore non viene usato, ma deve essere presente).",
+    "name": "Every click flips true/false",
+    "info": "msg.payload only has to exist (its value is not used, but it must be there).",
     "x": 220,
     "y": 60,
     "wires": []

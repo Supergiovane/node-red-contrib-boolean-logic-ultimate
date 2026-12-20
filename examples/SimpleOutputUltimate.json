@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "SimpleOutputUltimate - true/false emit",
     "disabled": false,
-    "info": "Esempio: ad ogni input il nodo emette TRUE su output 1 e FALSE su output 2 (indipendentemente dal payload in ingresso)."
+    "info": "Example: at every input the node sends TRUE on output 1 and FALSE on output 2 (whatever the incoming payload)."
   },
   {
     "id": "sou_cmt_1",
     "type": "comment",
     "z": "sou_tab_1",
-    "name": "Qualsiasi messaggio in ingresso genera true/false",
-    "info": "Utile per generare rapidamente un TRUE/FALSE senza usare due inject separati.",
+    "name": "Any incoming message produces true/false",
+    "info": "Handy to get a TRUE/FALSE quickly without two separate inject nodes.",
     "x": 260,
     "y": 60,
     "wires": []

@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "RateLimiterUltimate - debounce + control",
     "disabled": false,
-    "info": "Esempio: genera un burst di messaggi e limita la frequenza con RateLimiter (debounce)."
+    "info": "Example: sends a burst of messages and limits their rate with the Rate Limiter (debounce)."
   },
   {
     "id": "rl_cmt_1",
     "type": "comment",
     "z": "rl_tab_1",
     "name": "Burst → RateLimiter → Forward/Diagnostics",
-    "info": "Clicca BURST per generare messaggi ravvicinati. Output 1 = forward; Output 2 = diagnostica.\nUsa i pulsanti RESET/FLUSH e CHANGE MODE via topic \"rate\".",
+    "info": "Click BURST to send many close messages. Output 1 = messages that pass; Output 2 = diagnostics.\nUse the RESET/FLUSH and CHANGE MODE buttons through the \"rate\" topic.",
     "x": 290,
     "y": 60,
     "wires": []

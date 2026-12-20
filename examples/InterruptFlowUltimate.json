@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "InterruptFlowUltimate - block/pass/replay",
     "disabled": false,
-    "info": "Esempio: blocca il flusso quando riceve payload=false dal topic di trigger; riprende con payload=true; replay e reset tramite msg.play / msg.reset."
+    "info": "Example: stops the flow when it receives payload=false from the trigger topic; lets it pass again with payload=true; replay and reset with msg.play / msg.reset."
   },
   {
     "id": "int_cmt_1",
     "type": "comment",
     "z": "int_tab_1",
-    "name": "Topic di controllo: trigger",
-    "info": "1) Invia un messaggio 'DATA' (sarà memorizzato).\n2) Invia 'BLOCK' (topic=trigger, payload=false) per bloccare.\n3) Invia altri DATA: non passeranno ma verranno memorizzati.\n4) Invia 'PLAY' (topic=trigger, msg.play=true) per riprodurre l'ultimo memorizzato (con isReplay=true).\n5) Invia 'PASS' (topic=trigger, payload=true) per riprendere il flusso.\n6) Invia 'RESET' (topic=trigger, msg.reset=true) per cancellare il messaggio memorizzato.",
+    "name": "Control topic: trigger",
+    "info": "1) Send a 'DATA' message (it is stored).\n2) Send 'BLOCK' (topic=trigger, payload=false) to stop the flow.\n3) Send more DATA: it does not pass, but it is stored.\n4) Send 'PLAY' (topic=trigger, msg.play=true) to replay the last stored message (with isReplay=true).\n5) Send 'PASS' (topic=trigger, payload=true) to let messages pass again.\n6) Send 'RESET' (topic=trigger, msg.reset=true) to forget the stored message.",
     "x": 300,
     "y": 60,
     "wires": []

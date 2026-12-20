@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "translator-config - example usage",
     "disabled": false,
-    "info": "Esempio: usa translator-config per convertire stringhe (on/off, open/closed, ecc.) in booleani."
+    "info": "Example: uses a translator-config to turn texts (on/off, open/closed, etc.) into true/false."
   },
   {
     "id": "tr_cmt_1",
     "type": "comment",
     "z": "tr_tab_1",
-    "name": "Il FilterUltimate usa translator-config",
-    "info": "Invia payload \"open\"/\"closed\" e osserva su quale uscita viene instradato.",
+    "name": "The FilterUltimate node uses the translator-config",
+    "info": "Send payload \"open\"/\"closed\" and watch which output it goes to.",
     "x": 240,
     "y": 60,
     "wires": []

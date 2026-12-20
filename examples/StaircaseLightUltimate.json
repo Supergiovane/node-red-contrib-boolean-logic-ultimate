@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "StaircaseLightUltimate - timed light",
     "disabled": false,
-    "info": "Esempio: accende la luce per una durata e la spegne automaticamente, con warning pre-off opzionale."
+    "info": "Example: turns the light on for a set time and off by itself, with an optional warning before it goes off."
   },
   {
     "id": "st_cmt_1",
     "type": "comment",
     "z": "st_tab_1",
-    "name": "Trigger = payload true, off = payload false (se abilitato)",
-    "info": "Il topic di controllo è \"stairs\" (comandi on/off/extend).",
+    "name": "Trigger = payload true, off = payload false (if enabled)",
+    "info": "The control topic is \"stairs\" (commands on/off/extend).",
     "x": 300,
     "y": 60,
     "wires": []

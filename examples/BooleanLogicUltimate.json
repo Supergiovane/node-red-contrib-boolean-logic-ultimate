@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "BooleanLogicUltimate - AND/OR/XOR",
     "disabled": false,
-    "info": "Esempio base: 2 ingressi identificati da msg.topic (a/b). Il nodo calcola AND/OR/XOR e li espone su 3 uscite."
+    "info": "Basic example: 2 inputs told apart by msg.topic (a/b). The node computes AND/OR/XOR and sends them on its 3 outputs."
   },
   {
     "id": "bgu_cmt_1",
     "type": "comment",
     "z": "bgu_tab_1",
-    "name": "Invia A e B (topic diversi) per calcolare AND/OR/XOR",
-    "info": "Clicca gli inject (A/B true/false). Il nodo valuta quando ha ricevuto almeno un valore per ciascun topic, fino al conteggio inputCount.",
+    "name": "Send A and B (different topics) to compute AND/OR/XOR",
+    "info": "Click the inject nodes (A/B true/false). The node sends a result once it has a value for every topic, up to Inputs count.",
     "x": 250,
     "y": 60,
     "wires": []

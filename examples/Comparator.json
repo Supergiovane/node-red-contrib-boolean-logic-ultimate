@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "Comparator - compare two topics",
     "disabled": false,
-    "info": "Esempio: confronta due valori numerici identificati da msg.topic e produce true/false."
+    "info": "Example: compares two numbers told apart by msg.topic and sends true/false."
   },
   {
     "id": "cmp_cmt_1",
     "type": "comment",
     "z": "cmp_tab_1",
-    "name": "Confronto: t1 > t2",
-    "info": "Invia valori su topic t1 e t2. Il Comparator emette true/false quando ha entrambi i valori.",
+    "name": "Compare: t1 > t2",
+    "info": "Send values with topics t1 and t2. The Comparator sends true/false once it has both values.",
     "x": 210,
     "y": 60,
     "wires": []

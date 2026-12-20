@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "InvertUltimate - base + translator",
     "disabled": false,
-    "info": "Esempio: inversione booleana con translator-config (utile con payload Home Assistant on/off)."
+    "info": "Example: inverts true/false with a translator-config (useful with Home Assistant on/off payloads)."
   },
   {
     "id": "inv_cmt_1",
     "type": "comment",
     "z": "inv_tab_1",
-    "name": "Usa on/off (string) grazie al translator-config",
-    "info": "Il nodo converte il valore in booleano (con translator-config) e poi lo inverte.",
+    "name": "Send on/off (text) thanks to the translator-config",
+    "info": "The node turns the value into true/false (with the translator-config), then inverts it.",
     "x": 260,
     "y": 60,
     "wires": []

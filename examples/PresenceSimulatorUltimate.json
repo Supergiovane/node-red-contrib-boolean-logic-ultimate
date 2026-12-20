@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "PresenceSimulatorUltimate - sequence playback",
     "disabled": false,
-    "info": "Esempio: riproduce una sequenza programmata (un JSON per riga) per simulare presenza."
+    "info": "Example: replays a programmed sequence (one JSON per line) to simulate presence."
   },
   {
     "id": "ps_cmt_1",
     "type": "comment",
     "z": "ps_tab_1",
-    "name": "Topic di controllo: presence",
-    "info": "Usa START/STOP/RESET. La sequenza è definita nel nodo (campo Sequence).",
+    "name": "Control topic: presence",
+    "info": "Use START/STOP/RESET. The sequence is written in the node (Sequence field).",
     "x": 220,
     "y": 60,
     "wires": []

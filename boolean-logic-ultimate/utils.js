@@ -9,7 +9,7 @@ module.exports.ToBoolean = function ToBoolean(value, _configTranslationNode) {
     try {
       let translationTable = [];
       value = value.toLowerCase();
-      if (_configTranslationNode === null) {
+      if (_configTranslationNode === null || _configTranslationNode === undefined) {
         translationTable = DEFAULTTRANSLATIONINPUT.split("\n");
       } else {
         translationTable = _configTranslationNode.commandText.split("\n");
@@ -53,7 +53,7 @@ module.exports.ToAny = function ToAny(value, _configTranslationNode) {
 
   try {
     let translationTable = [];
-    if (_configTranslationNode === null) {
+    if (_configTranslationNode === null || _configTranslationNode === undefined) {
       // Don't do translation, because the default translation input may contin unwanted translations
       return value;
     } else {

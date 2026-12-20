@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "KalmanFilterUltimate - smooth noisy values",
     "disabled": false,
-    "info": "Esempio: genera un valore rumoroso e lo filtra con il Kalman filter."
+    "info": "Example: creates a noisy value and smooths it with the Kalman filter."
   },
   {
     "id": "kal_cmt_1",
     "type": "comment",
     "z": "kal_tab_1",
-    "name": "Clicca più volte \"Next sample\"",
-    "info": "Il Function genera una rampa con rumore. Confronta \"Raw\" e \"Filtered\".",
+    "name": "Click \"Next sample\" several times",
+    "info": "The Function node creates a noisy ramp. Compare \"Raw\" and \"Filtered\".",
     "x": 220,
     "y": 60,
     "wires": []

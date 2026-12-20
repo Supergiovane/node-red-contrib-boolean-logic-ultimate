@@ -5,6 +5,14 @@
 # CHANGELOG
 
 <p>
+<b>Version 1.2.23</b> December 2026<br/>
+- DOCS: new documentation with one page per node, rewritten from the code, at <a href="https://www.maxsupervibe.com/docs/boolean-logic-ultimate/">www.maxsupervibe.com/docs/boolean-logic-ultimate</a>. Comparator and Min-Max Limiter are documented for the first time. The <i>Help online</i> link in each node's editor and the end of each node's help open its own page.<br/>
+- FIX: Blinker now understands the default translation list: <code>on</code>, <code>1</code> and <code>"true"</code> start it, <code>off</code> and <code>0</code> stop it. Before, any value other than the boolean <code>true</code> stopped it. A value outside the list is now ignored.<br/>
+- FIX: Impulse: <code>send:100</code> sends the number 100, no longer the text "100".<br/>
+- FIX: Kalman Filter: the labels of the two fields were swapped. The field saved as R is now labelled <i>Process noise (R)</i> and the one saved as Q <i>Measurement noise (Q)</i>, as in kalmanjs. Settings and behaviour do not change.<br/>
+- CHANGE: the example flows are now in English.<br/>
+</p>
+<p>
 <b>Version 1.2.22</b> November 2026<br/>
 - NEW: Cerebrum Ultimate integration. When Cerebrum Ultimate is installed in the same Node-RED, the named Interrupt Flow, Presence Simulator, Staircase Light, Blinker and Railway Switch nodes publish their state to it, read-only. MCP clients can read them through the Cerebrum MCP server. See the <a href="https://www.maxsupervibe.com/docs/cerebrum-ultimate/">Cerebrum Ultimate documentation</a>.<br/>
 </p>

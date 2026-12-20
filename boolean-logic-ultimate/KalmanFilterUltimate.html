@@ -51,11 +51,11 @@
 		<input type="text" id="node-input-payloadPropName">
     </div>
 	<div class="form-row">
-		<label for="node-input-measurementNoise"><i class="icon-tag"></i> Measurement noise (R)</label>
+		<label for="node-input-measurementNoise"><i class="icon-tag"></i> Process noise (R)</label>
 		<input type="text" id="node-input-measurementNoise" placeholder="0.01">
 	</div>
 	<div class="form-row">
-		<label for="node-input-processNoise"><i class="icon-tag"></i> Process noise (Q)</label>
+		<label for="node-input-processNoise"><i class="icon-tag"></i> Measurement noise (Q)</label>
 		<input type="text" id="node-input-processNoise" placeholder="3">
 	</div>
 	<div class="form-row">
@@ -77,8 +77,8 @@ Please refer to [this](https://github.com/wouterbulten/kalmanjs) link, on how it
 |Property|Description|
 |--|--|
 | Input | It's the msg property to be evaluated. *By default, it is "payload", but you can also specify other properties, for example "payload.value"* |
-| Measurement noise | Kalman's <code>R</code> parameter. |
-| Process noise | Kalman's <code>Q</code> parameter. |
+| Process noise (R) | How fast the real value may change. Raise it to follow real changes faster (less smoothing). Default 0.01. |
+| Measurement noise (Q) | How noisy the readings are. Raise it to smooth more. Default 3. |
 | Translator Input | Translates the incoming <code>payload</code> value, to true/false. This allows the compatibility with, for example, **HomeAssistant** nodes. |
 
 <br/>

@@ -45,6 +45,7 @@ The rows are read from the top: the first row that matches decides.
 ## Which nodes use it
 
 - **To turn values into true/false:** [Boolean Logic](boolean-logic.md), [Invert](invert.md), [Filter](filter.md), [Toggle](toggle.md), [Interrupt Flow](interrupt-flow.md) (its control messages), [Staircase Light](staircase-light.md) (its trigger), and the diagnostics of the [Rate Limiter](rate-limiter.md).
+- **Only the default list:** [Blinker](blinker.md), which has no translator setting of its own.
 - **To turn words into output numbers:** [Railway Switch](railway-switch.md), where a row such as `night:2` selects output 2.
 
 ## Good to know

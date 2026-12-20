@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "DebouncerUltimate - burst filter",
     "disabled": false,
-    "info": "Esempio: filtra burst ravvicinati con il nodo DebouncerUltimate."
+    "info": "Example: filters bursts of close messages with the DebouncerUltimate node."
   },
   {
     "id": "db_cmt_1",
     "type": "comment",
     "z": "db_tab_1",
     "name": "Burst → Debouncer → Forward",
-    "info": "Clicca BURST per generare messaggi ravvicinati. Cambia la modalità con LEADING/TRAILING/BOTH oppure usa FLUSH/RESET via topic \"debouncer\".",
+    "info": "Click BURST to send many close messages. Change the mode with LEADING/TRAILING/BOTH, or use FLUSH/RESET through the \"debouncer\" topic.",
     "x": 300,
     "y": 60,
     "wires": []

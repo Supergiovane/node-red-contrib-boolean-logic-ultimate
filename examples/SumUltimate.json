@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "SumUltimate - sum + subtract",
     "disabled": false,
-    "info": "Esempi: somma con topic diversi e sottrazione con \"Subtract from\"."
+    "info": "Examples: a sum of different topics, and a subtraction with \"Subtract from\"."
   },
   {
     "id": "sum_cmt_1",
     "type": "comment",
     "z": "sum_tab_1",
-    "name": "SUM: ogni msg.topic rappresenta una variabile",
-    "info": "Il nodo memorizza l'ultimo valore per ciascun topic e ricalcola ad ogni arrivo.",
+    "name": "SUM: every msg.topic is a variable",
+    "info": "The node stores the last value of each topic and computes again at every message.",
     "x": 240,
     "y": 60,
     "wires": []
@@ -123,8 +123,8 @@
     "id": "sum_cmt_2",
     "type": "comment",
     "z": "sum_tab_1",
-    "name": "SUBTRACT: scegli il topic iniziale (Subtract from)",
-    "info": "Qui la sottrazione parte dal topic \"startNumber\" e sottrae a/b.",
+    "name": "SUBTRACT: choose the starting topic (Subtract from)",
+    "info": "Here the subtraction starts from the \"startNumber\" topic and subtracts a and b.",
     "x": 270,
     "y": 300,
     "wires": []

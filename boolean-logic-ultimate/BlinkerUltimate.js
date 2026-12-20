@@ -56,8 +56,14 @@ module.exports = function (RED) {
 			let sPayload = utils.fetchFromObject(msg, config.payloadPropName || "payload");
 
 			if (sPayload !== undefined) {
-				// 06/11/2019 
-				if (utils.ToBoolean(sPayload) === true) {
+				// 20/12/2026 The default translation list (on/off, 1/0, "true"/"false"...) applies: before, a
+				// text or a number always stopped the blinker. A value it cannot translate is ignored.
+				const bValue = utils.ToBoolean(sPayload, null);
+				if (bValue === undefined) {
+					setNodeStatus({ fill: "red", shape: "dot", text: "Invalid input " + sPayload });
+					return;
+				}
+				if (bValue === true) {
 					if (node.tBlinker !== null) clearInterval(node.tBlinker);
 					node.tBlinker = setInterval(handleTimer, node.blinkfrequency); //  Start the timer that handles the queue of telegrams
 					node.isBlinking = true;

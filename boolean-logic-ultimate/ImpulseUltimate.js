@@ -55,6 +55,8 @@ module.exports = function (RED) {
 								const parsed = JSON.parse(sVal);
 								if (parsed && typeof parsed === "object") {
 									sVal = parsed; // sVal is real object now
+								} else if (typeof parsed === "number" && Number.isFinite(parsed)) {
+									sVal = parsed; // 20/12/2026 send:100 sends the number 100, no longer the text "100"
 								}
 							} catch (e) {
 								// no valid JSON - sVal stays String. toLowerCase() could be done here if really needed, 

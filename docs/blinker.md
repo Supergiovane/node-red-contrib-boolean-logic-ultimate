@@ -13,7 +13,7 @@ Typical uses: blink the garden lights when the alarm goes off; blink a LED on a 
 
 ## How it works
 
-- Send `true` to start blinking; send `false` (or any other value) to stop.
+- Send `true` to start blinking; send `false` to stop. `on`/`off`, `1`/`0` and the other words of the default [Translator](translator.md) list work too; any other value is ignored.
 - While it blinks, the node sends at every interval: output 1 alternates `true`, `false`, `true`…; output 2 always sends the opposite of output 1.
 - When it stops, it sends once the **stop behavior** value of each output, so the light is left in a known state.
 
@@ -34,8 +34,8 @@ Each message carries `msg.payload` and the `msg.topic` of the last message recei
 
 | Message | Effect |
 | ------- | ------ |
-| `msg.payload = true` | Starts blinking (restarts it if already running). |
-| `msg.payload = false` | Stops blinking and sends the stop values. |
+| `msg.payload = true` (or `on`, `1`…) | Starts blinking (restarts it if already running). |
+| `msg.payload = false` (or `off`, `0`…) | Stops blinking and sends the stop values. |
 | `msg.interval = 2000` | Changes the interval, in milliseconds. If the blinker is running, the new interval applies at once. |
 
 ## Example
@@ -44,5 +44,5 @@ Import **Menu (☰) → Import → Examples → node-red-contrib-boolean-logic-u
 
 ## Good to know
 
-- Only a real boolean `true` starts the blinker. Texts such as `on` or `"true"` stop it, like `false`; put a [Filter](filter.md) before it if your source sends texts.
+- A value outside the default list (for example `"maybe"`) changes nothing, and the status shows *Invalid input*. Before version 1.2.23 only a boolean `true` started the blinker, and any other value stopped it.
 - When the flow is redeployed or Node-RED stops, the blinker stops and sends its stop values.

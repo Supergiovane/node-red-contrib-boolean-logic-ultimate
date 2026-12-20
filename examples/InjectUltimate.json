@@ -4,14 +4,14 @@
     "type": "tab",
     "label": "InjectUltimate - 4 outputs",
     "disabled": false,
-    "info": "Esempio: clicca il pulsante del nodo InjectUltimate per inviare messaggi su 4 uscite (true/false/toggle/JSON)."
+    "info": "Example: click the button of the InjectUltimate node to send messages on its 4 outputs (true/false/toggle/JSON)."
   },
   {
     "id": "iju_cmt_1",
     "type": "comment",
     "z": "iju_tab_1",
-    "name": "Clicca il pulsante a sinistra del nodo",
-    "info": "Output 1: true\nOutput 2: false\nOutput 3: toggle\nOutput 4: JSON definito nel nodo",
+    "name": "Click the button on the left of the node",
+    "info": "Output 1: true\nOutput 2: false\nOutput 3: toggle\nOutput 4: the JSON written in the node",
     "x": 240,
     "y": 60,
     "wires": []
