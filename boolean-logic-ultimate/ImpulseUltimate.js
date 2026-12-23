@@ -84,8 +84,10 @@ module.exports = function (RED) {
 					if (sCommand === "wait") {
 						// Wait
 						try {
-							if (!isNumeric(sVal)) throw (new error("Not number"));
-							await delay(Number(sVal));
+							// 23/12/2026 since 1.2.23 the value of wait:1000 is already the number 1000 (JSON.parse above)
+							const ms = typeof sVal === "number" ? sVal : (isNumeric(sVal) ? Number(sVal) : NaN);
+							if (!Number.isFinite(ms) || ms < 0) throw new Error("Not number");
+							await delay(ms);
 						} catch (error) {
 							node.isPlaying = false;
 							node.setNodeStatus({ fill: "red", shape: "dot", text: "ERROR: check the row " + element });
